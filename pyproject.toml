@@ -1,0 +1,11 @@
+[project]
+name = "geo-obsidian-bot"
+version = "0.1.0"
+description = "Telegram field-capture bot for Obsidian vaults with GeoJSON logging, local Whisper transcription, and PDF indexing"
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot>=21.0",
+    "python-dotenv>=1.0",
+    "faster-whisper>=1.0",
+    "pypdf>=4.0",
+]
